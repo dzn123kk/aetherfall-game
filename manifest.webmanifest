@@ -1,0 +1,12 @@
+{
+  "name": "AETHERFALL",
+  "short_name": "AETHERFALL",
+  "description": "RPG de ação 3D de mundo aberto no navegador.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05060c",
+  "theme_color": "#0b0d18",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
