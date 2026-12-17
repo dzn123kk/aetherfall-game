@@ -62,5 +62,5 @@ node tests/online.mjs
 
 ## Publicação
 
-O workflow `.github/workflows/deploy.yml` compila e publica no GitHub Pages a cada push na branch `main`.
-Em **Settings → Pages**, a fonte deve estar como **GitHub Actions**.
+O workflow `.github/workflows/deploy.yml` compila o jogo e envia o resultado para a branch `gh-pages` a cada push na `main`.
+Em **Settings → Pages**, a fonte deve ser **Deploy from a branch → gh-pages / (root)**.
